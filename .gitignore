@@ -1,0 +1,5 @@
+﻿# Local virtual env and OS artifacts
+.venv/
+*.log
+Thumbs.db
+desktop.ini
